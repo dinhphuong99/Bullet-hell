@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2aec2bb4ea24b0544bc7b65cfb7ef7c4, type: 3}
+  m_Name: NFlyECharacterProfile
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterProfileSO
+  feedbacks:
+  - state: 0
+    feedback:
+      animationStateNames:
+      - Idle
+      audioLibrary: {fileID: 11400000, guid: 0ea7690269f27f7488f78683590164ba, type: 2}
+  - state: 1
+    feedback:
+      animationStateNames:
+      - Move
+      audioLibrary: {fileID: 11400000, guid: 0ea7690269f27f7488f78683590164ba, type: 2}
+  - state: 2
+    feedback:
+      animationStateNames:
+      - Hit
+      audioLibrary: {fileID: 11400000, guid: 0ea7690269f27f7488f78683590164ba, type: 2}
+  - state: 3
+    feedback:
+      animationStateNames:
+      - Die
+      audioLibrary: {fileID: 11400000, guid: 0ea7690269f27f7488f78683590164ba, type: 2}

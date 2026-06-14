@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: 55b4fcb7979aaaf4fadb9eaa8b9708f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7492474941998908660
+    second: Bullet_enemy_1_0
+  - first:
+      213: 7935706620193994121
+    second: Bullet_enemy_1_1
+  - first:
+      213: -5102022311667439513
+    second: Bullet_enemy_1_2
+  - first:
+      213: 7177464698551352564
+    second: Bullet_enemy_1_3
+  - first:
+      213: -9194962690892838341
+    second: Bullet_enemy_1_4
+  - first:
+      213: 8298118631524765485
+    second: Bullet_enemy_1_5
+  - first:
+      213: -4552002183322903875
+    second: Bullet_enemy_1_6
+  - first:
+      213: -6527416296829183642
+    second: Bullet_enemy_1_7
+  - first:
+      213: -7038770703490974942
+    second: Bullet_enemy_1_8
+  - first:
+      213: 7537255231895811797
+    second: Bullet_enemy_1_9
+  - first:
+      213: -4988686557664312374
+    second: Bullet_enemy_1_10
+  - first:
+      213: -5138355270730812575
+    second: Bullet_enemy_1_11
+  - first:
+      213: -4274071914244293912
+    second: Bullet_enemy_1_12
+  - first:
+      213: -5455989613377202284
+    second: Bullet_enemy_1_13
+  - first:
+      213: 4861102987111452001
+    second: Bullet_enemy_1_14
+  - first:
+      213: 3159380174837353436
+    second: Bullet_enemy_1_15
+  - first:
+      213: 6380338460361726041
+    second: Bullet_enemy_1_16
+  - first:
+      213: 354932559340952476
+    second: Bullet_enemy_1_17
+  - first:
+      213: -900392999758940106
+    second: Bullet_enemy_1_18
+  - first:
+      213: 8444591157325580321
+    second: Bullet_enemy_1_19
+  - first:
+      213: 1935039750473438748
+    second: Bullet_enemy_1_20
+  - first:
+      213: 5966132243526197049
+    second: Bullet_enemy_1_21
+  - first:
+      213: -3573916050197300848
+    second: Bullet_enemy_1_22
+  - first:
+      213: -1103116704230427312
+    second: Bullet_enemy_1_23
+  - first:
+      213: -2011562256901212600
+    second: Bullet_enemy_1_24
+  - first:
+      213: 6629597880439073428
+    second: Bullet_enemy_1_25
+  - first:
+      213: -6218106127801437262
+    second: Bullet_enemy_1_26
+  - first:
+      213: -3338741158241823344
+    second: Bullet_enemy_1_27
+  - first:
+      213: -6182141159128358326
+    second: Bullet_enemy_1_28
+  - first:
+      213: -3420458508662969271
+    second: Bullet_enemy_1_29
+  - first:
+      213: 4874476799744592579
+    second: Bullet_enemy_1_30
+  - first:
+      213: -5847146054860320406
+    second: Bullet_enemy_1_31
+  - first:
+      213: 3641501571769207750
+    second: Bullet_enemy_1_32
+  - first:
+      213: 4083039865569211789
+    second: Bullet_enemy_1_33
+  - first:
+      213: -6635427687829888975
+    second: Bullet_enemy_1_34
+  - first:
+      213: 2192624411171276540
+    second: Bullet_enemy_1_35
+  - first:
+      213: -4247119751683786751
+    second: Bullet_enemy_1_36
+  - first:
+      213: 9070289711716666592
+    second: Bullet_enemy_1_37
+  - first:
+      213: -7243251383565112784
+    second: Bullet_enemy_1_38
+  - first:
+      213: -2567698507782804812
+    second: Bullet_enemy_1_39
+  - first:
+      213: -2881147694262087110
+    second: Bullet_enemy_1_40
+  - first:
+      213: 7093369406729352665
+    second: Bullet_enemy_1_41
+  - first:
+      213: 2431115565213310370
+    second: Bullet_enemy_1_42
+  - first:
+      213: -2066732495769197244
+    second: Bullet_enemy_1_43
+  - first:
+      213: 8052411355864298358
+    second: Bullet_enemy_1_44
+  - first:
+      213: 6396649490606310582
+    second: Bullet_enemy_1_45
+  - first:
+      213: -5509900219342586157
+    second: Bullet_enemy_1_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bullet_enemy_1_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 608
+        width: 104
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f44c5e434e9af760800000000000000
+      internalID: 7492474941998908660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_1
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 606
+        width: 110
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985f06a302b412e60800000000000000
+      internalID: 7935706620193994121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_2
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 719
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768e1fc3db9f139b0800000000000000
+      internalID: -5102022311667439513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_3
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 609
+        width: 103
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49815533}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc3f019d1a7b9360800000000000000
+      internalID: 7177464698551352564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_4
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 607
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3acc5e462ee46080800000000000000
+      internalID: -9194962690892838341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_5
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 607
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f85181ee6d82370800000000000000
+      internalID: 8298118631524765485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_6
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 607
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba5c3eb12a04d0c0800000000000000
+      internalID: -4552002183322903875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_7
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 607
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66996663675f965a0800000000000000
+      internalID: -6527416296829183642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_8
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 607
+        width: 104
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b7ef29653415e90800000000000000
+      internalID: -7038770703490974942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_9
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 422
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6ba9603b5b99860800000000000000
+      internalID: 7537255231895811797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_10
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 422
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac307aac100a4cab0800000000000000
+      internalID: -4988686557664312374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_11
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 422
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163755efa15e0b8b0800000000000000
+      internalID: -5138355270730812575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_12
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 422
+        width: 106
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eabefe2d327fa4c0800000000000000
+      internalID: -4274071914244293912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_13
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 422
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4975e6c8a5e6844b0800000000000000
+      internalID: -5455989613377202284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_14
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 422
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d4e5b596b167340800000000000000
+      internalID: 4861102987111452001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_15
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 422
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb8797a78f58db20800000000000000
+      internalID: 3159380174837353436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_16
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 423
+        width: 104
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9589f9476048b8850800000000000000
+      internalID: 6380338460361726041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_17
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 239
+        width: 105
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bdcbe3849fce400800000000000000
+      internalID: 354932559340952476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_18
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 337
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638be1356592183f0800000000000000
+      internalID: -900392999758940106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_19
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 227
+        width: 108
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128cbcd8ae6313570800000000000000
+      internalID: 8444591157325580321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_20
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 217
+        width: 127
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16da399664aada10800000000000000
+      internalID: 1935039750473438748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_21
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 345
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f12626aa5fbc250800000000000000
+      internalID: 5966132243526197049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_22
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 321
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0993ceaa946e66ec0800000000000000
+      internalID: -3573916050197300848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 339
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055bb8ab331f0b0f0800000000000000
+      internalID: -1103116704230427312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_24
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 332
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846f1d9f8ce7514e0800000000000000
+      internalID: -2011562256901212600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_25
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 220
+        width: 143
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ae04ba520110c50800000000000000
+      internalID: 6629597880439073428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_26
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 220
+        width: 139
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b337b4fb69d4b9a0800000000000000
+      internalID: -6218106127801437262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_27
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 224
+        width: 135
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09515022b986aa1d0800000000000000
+      internalID: -3338741158241823344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_28
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 225
+        width: 132
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4225d2ce5f943aa0800000000000000
+      internalID: -6182141159128358326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_29
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 319
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c6e26db171880d0800000000000000
+      internalID: -3420458508662969271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_30
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 239
+        width: 104
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cac8a2c2de95a340800000000000000
+      internalID: 4874476799744592579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_31
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 239
+        width: 109
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61593284a3cadea0800000000000000
+      internalID: -5847146054860320406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_32
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 308
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb8452d266398230800000000000000
+      internalID: 3641501571769207750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_33
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 296
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85f207ff1fd9a830800000000000000
+      internalID: 4083039865569211789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_34
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 248
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130ab168ca93ae3a0800000000000000
+      internalID: -6635427687829888975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_35
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 228
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6c6b1f844cd6e10800000000000000
+      internalID: 2192624411171276540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_36
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 256
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108b75a86133f05c0800000000000000
+      internalID: -4247119751683786751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_37
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 233
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec80c4bf6420ed70800000000000000
+      internalID: 9070289711716666592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_38
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 227
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aaeb73e3dca7b90800000000000000
+      internalID: -7243251383565112784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_39
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 44
+        width: 101
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba2e49bfc3bd5cd0800000000000000
+      internalID: -2567698507782804812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_40
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 42
+        width: 105
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a329212ef6b1408d0800000000000000
+      internalID: -2881147694262087110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_41
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 39
+        width: 124
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5f9b4a4e5b07260800000000000000
+      internalID: 7093369406729352665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_42
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 39
+        width: 125
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad5678d9be0db120800000000000000
+      internalID: 2431115565213310370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_43
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 49
+        width: 105
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445abefbebd7153e0800000000000000
+      internalID: -2066732495769197244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_44
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 48
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673fc93f679efbf60800000000000000
+      internalID: 8052411355864298358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_45
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 49
+        width: 104
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4c54022d675c850800000000000000
+      internalID: 6396649490606310582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet_enemy_1_46
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 51
+        width: 101
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3defc3671f6e883b0800000000000000
+      internalID: -5509900219342586157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 18a45af367179e844974329dd900462e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bullet_enemy_1_0: 7492474941998908660
+      Bullet_enemy_1_1: 7935706620193994121
+      Bullet_enemy_1_10: -4988686557664312374
+      Bullet_enemy_1_11: -5138355270730812575
+      Bullet_enemy_1_12: -4274071914244293912
+      Bullet_enemy_1_13: -5455989613377202284
+      Bullet_enemy_1_14: 4861102987111452001
+      Bullet_enemy_1_15: 3159380174837353436
+      Bullet_enemy_1_16: 6380338460361726041
+      Bullet_enemy_1_17: 354932559340952476
+      Bullet_enemy_1_18: -900392999758940106
+      Bullet_enemy_1_19: 8444591157325580321
+      Bullet_enemy_1_2: -5102022311667439513
+      Bullet_enemy_1_20: 1935039750473438748
+      Bullet_enemy_1_21: 5966132243526197049
+      Bullet_enemy_1_22: -3573916050197300848
+      Bullet_enemy_1_23: -1103116704230427312
+      Bullet_enemy_1_24: -2011562256901212600
+      Bullet_enemy_1_25: 6629597880439073428
+      Bullet_enemy_1_26: -6218106127801437262
+      Bullet_enemy_1_27: -3338741158241823344
+      Bullet_enemy_1_28: -6182141159128358326
+      Bullet_enemy_1_29: -3420458508662969271
+      Bullet_enemy_1_3: 7177464698551352564
+      Bullet_enemy_1_30: 4874476799744592579
+      Bullet_enemy_1_31: -5847146054860320406
+      Bullet_enemy_1_32: 3641501571769207750
+      Bullet_enemy_1_33: 4083039865569211789
+      Bullet_enemy_1_34: -6635427687829888975
+      Bullet_enemy_1_35: 2192624411171276540
+      Bullet_enemy_1_36: -4247119751683786751
+      Bullet_enemy_1_37: 9070289711716666592
+      Bullet_enemy_1_38: -7243251383565112784
+      Bullet_enemy_1_39: -2567698507782804812
+      Bullet_enemy_1_4: -9194962690892838341
+      Bullet_enemy_1_40: -2881147694262087110
+      Bullet_enemy_1_41: 7093369406729352665
+      Bullet_enemy_1_42: 2431115565213310370
+      Bullet_enemy_1_43: -2066732495769197244
+      Bullet_enemy_1_44: 8052411355864298358
+      Bullet_enemy_1_45: 6396649490606310582
+      Bullet_enemy_1_46: -5509900219342586157
+      Bullet_enemy_1_5: 8298118631524765485
+      Bullet_enemy_1_6: -4552002183322903875
+      Bullet_enemy_1_7: -6527416296829183642
+      Bullet_enemy_1_8: -7038770703490974942
+      Bullet_enemy_1_9: 7537255231895811797
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

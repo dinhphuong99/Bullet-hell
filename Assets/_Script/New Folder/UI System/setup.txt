@@ -1,0 +1,57 @@
+Để hệ thống UI này hoạt động trơn tru và có khả năng mở rộng (scale) cực tốt, chúng ta sẽ áp dụng mô hình **Decoupled UI** (UI tách biệt). Tức là các Panel không bao giờ gọi trực tiếp nhau mà thông qua một "nhạc trưởng" là UIManager.
+Dưới đây là các bước thiết lập và chiến lược mở rộng khi game của bạn lớn dần.
+### 1. Thiết lập Cấu trúc (Hierarchy Setup)
+Việc sắp xếp trong Unity là cực kỳ quan trọng để đảm bảo tính **đa thiết bị**.
+ * **Canvas (Root):**
+   * **UI Scale Mode:** Chọn Scale With Screen Size.
+   * **Reference Resolution:** Thường là 1920 x 1080.
+   * **Screen Match Mode:** Chọn Match Width or Height (Thường để giá trị 0.5 cho đa số game, hoặc 1 nếu game màn hình dọc).
+ * **UIManager (GameObject):** Chứa script UIManager để quản lý logic đóng/mở.
+ * **UI Panels (Children of Canvas):**
+   * Mỗi Panel (MainMenu, Settings, Inventory) là một GameObject riêng biệt.
+   * Gắn script kế thừa từ BaseUIView vào mỗi Panel.
+   * **SafeAreaFitter:** Gắn vào một GameObject con ngay dưới Panel (gọi là "Container") để đảm bảo các nút bấm không bị che bởi tai thỏ trên điện thoại.
+### 2. Khi game bổ sung tính năng mới (Scalability)
+Nguyên tắc **Open/Closed** trong SOLID cho phép bạn thêm tính năng mà không cần sửa code cũ.
+#### Trường hợp A: Thêm một loại UI mới (Ví dụ: Quest Log)
+Bạn không cần sửa UIManager. Chỉ cần:
+ 1. Tạo Panel mới trong Hierarchy.
+ 2. Viết script QuestLogView : BaseUIView.
+ 3. Gọi UIManager.Instance.OpenUI(questLogInstance) từ bất cứ đâu.
+#### Trường hợp B: Thêm hiệu ứng Animation khi mở UI
+Thay vì viết code animation vào từng Panel (vi phạm SRP), hãy tạo một class riêng xử lý hiệu ứng.
+```csharp
+public interface IUIAnimation
+{
+    void PlayShow(RectTransform target);
+    void PlayHide(RectTransform target);
+}
+
+// Bạn có thể có nhiều loại hiệu ứng: Fade, Slide, Scale...
+public class FadeUIAnimation : IUIAnimation { /* Logic DOTween hoặc Animator */ }
+
+```
+Trong BaseUIView, bạn chỉ cần gọi IUIAnimation.PlayShow(). Nếu muốn đổi từ hiệu ứng Fade sang Slide, bạn chỉ cần thay đổi class triển khai mà không động vào logic đóng/mở của UI.
+#### Trường hợp C: Hỗ trợ thêm Controller/Gamepad (Rebind nâng cao)
+Với kiến trúc IInputService, nếu sau này bạn muốn hỗ trợ thêm tay cầm PS5 hay Xbox:
+ 1. Tạo class GamepadInputService : IInputService.
+ 2. Trong UIManager, đổi dòng khởi tạo sang class mới.
+ 3. **Tất cả UI hiện tại sẽ tự động hoạt động với tay cầm** mà không cần sửa một dòng code UI nào.
+### 3. Quy trình Rebind Key (Mô hình hóa)
+Để hỗ trợ keyRebind một cách chuyên nghiệp cho cả 2 hệ thống:
+ * **Với Input cũ:** Bạn lưu Dictionary vào PlayerPrefs hoặc file JSON. Khi nhấn nút Rebind, bạn đợi Input.anyKeyDown và cập nhật Dictionary.
+ * **Với Input mới:** Sử dụng phương thức PerformInteractiveRebinding() của Unity Input System.
+**Quy trình chuẩn:**
+ 1. Người dùng nhấn nút "Rebind Submit".
+ 2. UI hiển thị thông báo "Press any key...".
+ 3. InputService lắng nghe phím tiếp theo.
+ 4. Cập nhật Binding và lưu vào bộ nhớ máy (Save Game).
+ 5. Cập nhật nhãn (Label) trên nút bấm để hiển thị phím mới.
+### 4. Tổng kết quy trình vận hành
+ 1. **Sự kiện:** Người chơi nhấn phím "I".
+ 2. **InputService:** Nhận tín hiệu và báo về logic game.
+ 3. **Logic:** Gọi UIManager.Instance.OpenUI(inventoryPanel).
+ 4. **UIManager:** Đẩy inventoryPanel vào Stack, kiểm tra nếu có UI nào đang mở thì xử lý (ẩn đi hoặc làm mờ).
+ 5. **View:** inventoryPanel chạy hiệu ứng xuất hiện, tự bóp méo theo SafeArea nếu đang ở trên Mobile.
+Cách tiếp cận này giúp bạn có một hệ thống "cứng cáp" nhưng lại rất "linh hoạt" (Robust yet Flexible). Bạn có thể mang toàn bộ các file script này sang dự án khác mà không cần chỉnh sửa gì nhiều.
+Bạn có muốn tôi viết cụ thể một ví dụ về cách kết hợp **DOTween** để làm hiệu ứng đóng/mở UI mượt mà cho hệ thống này không?

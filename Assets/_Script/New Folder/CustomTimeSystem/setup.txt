@@ -1,0 +1,150 @@
+Trong hệ thống chúng ta vừa xây dựng, bạn sẽ thay thế hoàn toàn các lệnh mặc định của Unity bằng các thuộc tính từ lớp **CustomTime**.
+Việc thay thế này cực kỳ đơn giản vì mình đã cố ý đặt tên các thuộc tính giống hệt với Unity để bạn không phải thay đổi tư duy lập trình.
+Dưới đây là bảng đối chiếu chi tiết:
+| Lệnh mặc định của Unity | Lệnh thay thế trong hệ thống mới | Ghi chú quan trọng |
+|---|---|---|
+| **Time.deltaTime** | **CustomTime.deltaTime** | Tự động trả về 0 khi isPaused = true. Tự động nhân với timeScale. |
+| **Time.time** | **CustomTime.time** | Thời gian tổng của Gameplay. Sử dụng double bên trong nên chính xác tuyệt đối. |
+| **Time.timeScale** | **CustomTime.timeScale** | Dùng để làm chậm/nhanh game mà không ảnh hưởng tới vật lý mặc định của Unity. |
+| **Time.unscaledDeltaTime** | **CustomTime.unscaledDeltaTime** | Dùng cho UI hoặc các hệ thống cần chạy bất chấp game đang bị làm chậm. |
+| **FixedUpdate()** | **OnFixedLogicTick()** | (Dành cho Bullet Hell) Thay vì dùng hàm của Unity, hãy dùng Interface ITickable. |
+### Ví dụ thực tế khi chuyển đổi Code
+#### 1. Logic di chuyển thông thường (Zombie, Plant)
+Thay vì viết trong Update truyền thống, bạn có thể viết ở bất cứ đâu:
+```csharp
+// TRƯỚC (Dùng Unity Time)
+void Update() {
+    transform.position += Vector3.right * speed * Time.deltaTime;
+}
+
+// SAU (Dùng CustomTime)
+void Update() {
+    // Nếu CustomTime.isPaused = true, deltaTime sẽ là 0, Zombie tự dừng lại
+    transform.position += Vector3.right * speed * CustomTime.deltaTime;
+}
+
+```
+#### 2. Logic đạn Bullet Hell (Độ chính xác cao)
+Đối với đạn, bạn không dùng Update mà dùng ITickable để đảm bảo đạn bay mượt và không xuyên tường:
+```csharp
+public class Bullet : MonoBehaviour, ITickable {
+    public void OnFixedLogicTick(float fixedDeltaTime) {
+        // Luôn dùng fixedDeltaTime được truyền vào (0.01s) 
+        // để đảm bảo quỹ đạo đạn chuẩn xác 100%
+        transform.position += direction * bulletSpeed * fixedDeltaTime;
+    }
+
+    public void OnVisualUpdate(float alpha) {
+        // Dùng alpha để nội suy hình ảnh (giúp đạn siêu mượt)
+    }
+}
+
+```
+#### 3. Điều khiển trạng thái Game
+Bạn có thể gọi các lệnh này từ bất kỳ Script quản lý Menu hay Kỹ năng nào:
+```csharp
+// Dừng toàn bộ Gameplay (nhưng Menu vẫn hoạt động)
+CustomTime.isPaused = true;
+
+// Kích hoạt Slow Motion (0.2x tốc độ)
+CustomTime.timeScale = 0.2f;
+
+// Trở về bình thường
+CustomTime.timeScale = 1.0f;
+
+```
+### Tại sao bạn nên dùng CustomTime.deltaTime thay vì Time.deltaTime?
+Khi bạn dùng CustomTime.deltaTime, bạn đang tận dụng **"Kênh thời gian Gameplay"**.
+ * Nếu bạn muốn đóng băng quái vật nhưng cho phép người chơi di chuyển nhanh để né đạn (Time Warp), bạn chỉ cần tạo thêm một biến CustomTime.Player.deltaTime trong hệ thống.
+ * Nếu dùng Time.deltaTime mặc định, bạn sẽ phải can thiệp vào Time.timeScale của cả Engine, điều này sẽ làm đứng cả hệ thống hạt (Particles), âm thanh và các plugin bên thứ ba mà bạn không muốn tác động tới.
+Hệ thống này giúp bạn trở thành **"Chúa tể thời gian"** trong chính mã nguồn của mình!
+
+
+Để hệ thống thời gian hoạt động mượt mà và đồng bộ, việc setup cho Animation và Audio cần tuân thủ nguyên tắc: **Cập nhật giá trị dựa trên CustomTime.timeScale thay vì để Engine tự quyết định.**
+Dưới đây là hướng dẫn chi tiết cách thiết lập (Setup) cho hai hệ thống này:
+### 1. Đối với Animation (Animator)
+Trong Unity, Animator mặc định chạy theo Time.timeScale. Tuy nhiên, vì chúng ta đã tách biệt các kênh thời gian, bạn cần setup như sau:
+#### Bước 1: Tạo Script đồng bộ (TimeSyncedAnimator)
+Gắn script này vào bất kỳ GameObject nào có thành phần Animator.
+```csharp
+using UnityEngine;
+
+[RequireComponent(typeof(Animator))]
+public class TimeSyncedAnimator : MonoBehaviour
+{
+    private Animator _animator;
+    [SerializeField] private float baseSpeed = 1f; // Tốc độ gốc của hành động
+
+    void Awake() => _animator = GetComponent<Animator>();
+
+    void Update()
+    {
+        // Kiểm tra nếu game đang Pause
+        if (CustomTime.isPaused)
+        {
+            _animator.speed = 0f;
+        }
+        else
+        {
+            // Đồng bộ tốc độ Animation với Gameplay TimeScale
+            // Ví dụ: Gameplay chậm 0.5x thì Animation cũng chậm 0.5x
+            _animator.speed = baseSpeed * CustomTime.timeScale;
+        }
+    }
+}
+
+```
+#### Bước 2: Thiết lập trong Inspector
+ * **Update Mode:** Trong thành phần Animator, hãy để Update Mode là **Normal**.
+ * **Cẩn trọng với Root Motion:** Nếu bạn dùng Root Motion để di chuyển nhân vật, hãy đảm bảo script di chuyển của bạn cũng đang đọc CustomTime.deltaTime để tránh việc nhân vật bị trượt chân.
+### 2. Đối với Audio (Âm thanh)
+Âm thanh phức tạp hơn vì nó chia làm hai loại: **Hiệu ứng (SFX)** và **Nhạc nền (BGM)**.
+#### Bước 1: Setup Audio Mixer (Khuyên dùng)
+Đây là cách chuyên nghiệp nhất để quản lý âm thanh hàng loạt.
+ 1. Vào Window > Audio > Audio Mixer.
+ 2. Tạo hai nhóm (Groups): **SFX** và **BGM**.
+ 3. Trên Group SFX: Chuột phải vào chữ **Pitch**, chọn **Expose 'Pitch' to script**. Đặt tên lại là SFXPitch.
+ 4. Trên Group BGM: Thêm một hiệu ứng **Lowpass Filter**. Chuột phải vào Cutoff Freq, chọn **Expose to script**. Đặt tên là BGMCutoff.
+#### Bước 2: Script điều khiển tập trung trong TimeManager
+Cập nhật TimeManager.cs để điều phối âm thanh toàn game:
+```csharp
+using UnityEngine.audio;
+
+public class TimeManager : MonoBehaviour
+{
+    public AudioMixer mainMixer;
+
+    void Update()
+    {
+        // ... (Logic tính toán thời gian cũ) ...
+
+        UpdateAudioEffects();
+    }
+
+    private void UpdateAudioEffects()
+    {
+        if (mainMixer == null) return;
+
+        float scale = CustomTime.timeScale;
+
+        // 1. Chỉnh Pitch cho SFX (0.5x time -> trầm xuống nửa tông)
+        // Lưu ý: Mixer Pitch mặc định là 1.0
+        mainMixer.SetFloat("SFXPitch", Mathf.Max(0.1f, scale));
+
+        // 2. Chỉnh Lowpass Filter cho BGM (Tạo hiệu ứng mờ ảo khi slow-mo)
+        // Khi scale = 1, tần số là 22000Hz (nghe rõ). Khi scale giảm, tần số giảm theo.
+        float cutoff = Mathf.Lerp(600f, 22000f, scale);
+        mainMixer.SetFloat("BGMCutoff", cutoff);
+    }
+}
+
+```
+### 3. Lưu ý đặc biệt cho cơ chế Tua ngược (Rewind)
+Nếu bạn thực hiện tính năng **Rewind**, cả Animation và Audio đều cần xử lý đặc biệt:
+ * **Animation:** Unity không hỗ trợ chạy ngược Animator một cách tự nhiên. Bạn phải tắt Animator (animator.enabled = false) và tự cập nhật thời gian diễn hoạt bằng hàm animator.Play("StateName", layer, normalizedTime) dựa trên dữ liệu bạn đã lưu trong History Buffer.
+ * **Audio:** Khi tua ngược, cách tốt nhất là **Mute (Tắt tiếng)** hoặc phát một đoạn âm thanh "Rewind SFX" đặc thù. Việc phát ngược một bản nhạc trong thời gian thực cực kỳ tốn tài nguyên và nghe thường không hay.
+### Tóm tắt các bước Setup:
+ 1. **Animator:** Gắn TimeSyncedAnimator, để Update Mode là Normal.
+ 2. **Audio:** Dùng Audio Mixer, expose biến Pitch và Lowpass Filter.
+ 3. **Hệ thống hạt (Particles):** Nếu có dùng Particle System, hãy đảm bảo chọn Simulation Space = World và trong script điều khiển, bạn có thể chỉnh particleSystem.main.simulationSpeed = CustomTime.timeScale.
+Với setup này, khi bạn gọi CustomTime.timeScale = 0.2f, toàn bộ thế giới sẽ chậm lại: Zombie bước đi chậm rãi, tiếng súng nổ trầm đục kịch tính, và nhạc nền trở nên mờ ảo, tạo ra trải nghiệm cực kỳ đồng nhất.

@@ -1,0 +1,1 @@
+"Hệ thống của tôi sử dụng cơ chế Fixed Timestep Accumulator dựa trên Unscaled Time để tách biệt hoàn toàn Logic khỏi Tốc độ khung hình (FPS), kết hợp với Double-precision Clock để triệt tiêu sai số dấu phẩy động."

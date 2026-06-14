@@ -1,0 +1,17 @@
+Cách gọi bắn đạn
+
+Ví dụ:
+
+bulletSystem.Fire(
+    transform.position,
+    fireDirection,
+    8f,
+    EntityLayer.Player | EntityLayer.Wall);
+
+Nếu là đạn của player thì thường mask sẽ là:
+
+EntityLayer.Enemy | EntityLayer.Wall
+
+Nếu là đạn của enemy thì:
+
+EntityLayer.Player | EntityLayer.Wall
